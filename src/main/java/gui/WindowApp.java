@@ -20,7 +20,7 @@ public class WindowApp extends Application {
     @Override
     public void start(Stage stage) {
         // ─── Заголовок ───────────────────────────────────────────────
-        Label title = new Label("Lab4 — DataProcessing");
+        Label title = new Label("Обработка данных");
         title.setFont(Font.font("System", FontWeight.BOLD, 16));
         title.setStyle("-fx-text-fill: white;");
 
@@ -138,7 +138,7 @@ public class WindowApp extends Application {
 
         // ─── Сцена ───────────────────────────────────────────────────
         Scene scene = new Scene(root, 780, 480);
-        stage.setTitle("Lab4 — DataProcessing (JavaFX)");
+        stage.setTitle("Обработка данных");
         stage.setScene(scene);
         stage.show();
     }
